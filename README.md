@@ -2,15 +2,15 @@
 
 ## Version 2.0
 
-[Telecharger le setup Windows 64 bits](https://github.com/tiktokservat7-stack/servat-gta-vi-launcher/releases/latest/download/Servat-GTA-VI-Launcher-2.0.0-Setup.exe)
+[Telecharger le setup Windows 64 bits](https://github.com/tiktokservat7-stack/servat-gta-vi-launcher/releases/latest/download/Servat-GTA-VI-Launcher-2.0.1-Setup.exe)
 
 [Toutes les versions](https://github.com/tiktokservat7-stack/servat-gta-vi-launcher/releases)
 
 Le setup installe le launcher compile, le moteur et les shaders de remplacement.
 Le jeu n'est pas inclus et doit etre fourni separement par l'utilisateur.
 Les composants manquants peuvent etre installes depuis l'onglet Runtimes.
-Le mode invite fonctionne sans serveur de comptes. Les fonctions de compte et de
-sauvegarde en ligne necessitent un serveur SERVAT configure par l'utilisateur.
+Le mode invite fonctionne sans serveur de comptes. Les fonctions de
+compte utilisent le site SERVAT ; les sauvegardes en ligne ne sont pas encore actives.
 
 Le launcher verifie les mises a jour GitHub au demarrage puis toutes les 30 minutes.
 Un bandeau propose d'installer la prochaine version. Les archives de mise a jour
