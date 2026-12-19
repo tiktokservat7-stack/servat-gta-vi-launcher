@@ -2,7 +2,7 @@
 
 ## Version 2.0
 
-[Telecharger le setup Windows 64 bits](https://github.com/tiktokservat7-stack/servat-gta-vi-launcher/releases/latest/download/Servat-GTA-VI-Launcher-2.2.6-Setup.exe)
+[Telecharger le setup Windows 64 bits](https://github.com/tiktokservat7-stack/servat-gta-vi-launcher/releases/latest/download/Servat-GTA-VI-Launcher-2.2.7-Setup.exe)
 
 [Toutes les versions](https://github.com/tiktokservat7-stack/servat-gta-vi-launcher/releases)
 
@@ -25,4 +25,4 @@ Voir LICENSE. L'installeur et les executables ne sont pas signes numeriquement.
 
 Suivre les instructions SERVAT-RELEASE.md dans l'archive de sources.
 Les assets requis par l'application sont `vodka-win64.zip` et `SHA256SUMS.txt`.
-Utiliser un tag stable `v2.2.7`, `v2.2.8`, etc. et une version strictement superieure.
+Utiliser un tag stable `v2.2.8`, `v2.2.9`, etc. et une version strictement superieure.
